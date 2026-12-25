@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey folks, I'm Wichita318 🌌
 
-<!--
-**Wichita318/Wichita318** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Indie hacker · Diving into Rust
 
-Here are some ideas to get you started:
+> Mobile developer | C. Playing with databases. Enjoys cats and drones. Learning Spanish. 🌙
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm up to
+
+- 🔨 Building a local-first app
+- 📚 Learning Ruby and Go
+- 🧪 Exploring side projects
+
+### Away from the keyboard
+
+- Into gardening
+- Happiest with a coffee and a blank page
+
+### Languages
+
+- Speaks Indonesian
+
+### Daily drivers
+
+- Kotlin, Python & Flask, Python & Django, Go & Docker, Perl
+
+### A few things about me
+
+- 🔭 Currently building a notes app
+- 🌱 Learning French and Finnish
+- 🗣️ Conversational Estonian
+- 🎯 Interested in Linux and type systems
